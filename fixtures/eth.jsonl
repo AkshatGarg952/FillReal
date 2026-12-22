@@ -1,0 +1,2 @@
+{"type":"snapshot","coin":"ETH","source_ms":10000,"receive_ms":10000,"session_id":"fixture","sequence":1,"bids":[["99","10"]],"asks":[["100","2"],["101","3"],["103","5"]]}
+{"type":"snapshot","coin":"ETH","source_ms":10250,"receive_ms":10250,"session_id":"fixture","sequence":2,"bids":[["98","5"]],"asks":[["101","1"],["102","4"]]}

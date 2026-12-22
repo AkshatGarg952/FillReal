@@ -8,3 +8,5 @@ build/
 dist/
 *.jsonl
 fillreal-report.json
+
+!fixtures/eth.jsonl
