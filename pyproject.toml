@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fillreal"
+version = "0.1.0"
+description = "Deterministic, read-only order book execution simulation and replay"
+requires-python = ">=3.10"
+dependencies = ["websockets>=12,<16", "streamlit>=1.40,<2"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+fillreal = "fillreal.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["fillreal*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
